@@ -1,0 +1,28 @@
+[project]
+name = "bt-code"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "altair>=5",
+    "fastapi>=0.131.0",
+    "ipykernel>=7.2.0",
+    "markdown>=3.10.2",
+    "mcp[cli]>=1.26.0",
+    "networkx>=3.6.1",
+    "numpy>=2.4.2",
+    "openai>=2.21.0",
+    "openpyxl>=3.1.5",
+    "pandas<3",
+    "plotly>=6.5.2",
+    "preswald>=0.1.14",
+    "pydantic>=2.12.5",
+    "pyinstrument>=5.1.2",
+    "python-dotenv>=1.2.1",
+    "setuptools<71",
+    "simpy>=4.1.1",
+    "sqlalchemy>=2.0.46",
+    "streamlit>=1.40.0",
+    "uvicorn[standard]>=0.41.0",
+]
